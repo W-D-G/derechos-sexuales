@@ -1,0 +1,195 @@
+/* ===========================
+    ESTILOS GENERALES INDEX
+=========================== */
+
+body {
+    background: #FFF2F2;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* ===========================
+        CABECERA
+=========================== */
+
+header {
+    background: #FF6B6B;
+    padding: 20px;
+    text-align: center;
+    color: white;
+    border-bottom: 5px solid #FF9E9E;
+}
+
+/* ===========================
+        MENÚ ORDENADO (Opción D)
+=========================== */
+
+nav {
+    background: #FF9E9E;
+    padding: 0;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.20);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    
+    /* El truco: distribución uniforme */
+    display: flex;
+    grid-template-columns: repeat(7, 1fr);  /* 7 botones */
+    align-items: stretch;
+}
+
+nav ul li {
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    padding: 15px 10px;
+    color: white;
+    background: #FF6B6B;
+    text-decoration: none;
+    font-weight: bold;
+    border-right: 2px solid #FF9E9E;
+    
+    /* suena más limpio al ser rectangular */
+    border-radius: 0;
+    
+    transition: 0.25s ease;
+}
+
+/* Quitar borde al último botón */
+nav ul li:last-child a {
+    border-right: none;
+}
+
+/* Efecto hover y activo */
+nav ul li a:hover,
+nav ul li a.active {
+    background: #7A1E48;
+    transform: translateY(-2px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    nav ul {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    nav ul {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ===========================
+        INTRODUCCIÓN
+=========================== */
+
+.intro {
+    max-width: 900px;
+    margin: 30px auto;
+    text-align: center;
+    padding: 20px;
+}
+
+.intro h2 {
+    font-size: 2rem;
+    color: #7A1E48;
+}
+
+.intro p {
+    color: #444;
+    font-size: 1.1rem;
+}
+
+/* ===========================
+           TARJETAS
+=========================== */
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.card {
+    background: white;
+    width: 300px;
+    padding: 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: transform .3s, box-shadow .3s, background .3s;
+    border-top: 6px solid #FF6B6B;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+    background: #FFD4D4;
+}
+
+.card img {
+    width: 85px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #7A1E48;
+    font-size: 1.3rem;
+}
+
+/* ===========================
+         MULTIMEDIA
+=========================== */
+
+.media-section {
+    max-width: 900px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.media-section h2 {
+    color: #7A1E48;
+    font-size: 1.7rem;
+}
+
+.video-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* ===========================
+        FOOTER MEJORADO
+=========================== */
+
+footer {
+    background: #7A1E48;
+    padding: 20px;
+    margin-top: 50px;
+    text-align: center;
+    color: #FFD4D4;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+    border-top: 6px solid #FF9E9E;
+}
+
+footer p {
+    margin: 0;
+}
